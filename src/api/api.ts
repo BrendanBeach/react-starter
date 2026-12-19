@@ -6,7 +6,7 @@ const DEFAULT_HEADERS = {
 };
 
 export const api = axios.create({
-  baseURL: `https://pokeapi.co/api/v2/`,
+  baseURL: import.meta.env.VITE_API_BASE_URL,
   headers: {
     ...DEFAULT_HEADERS,
   },
